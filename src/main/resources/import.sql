@@ -1,0 +1,2 @@
+INSERT INTO Conta (id, numero, saldo, cliente) VALUES (nextval('Conta_SEQ'), '123-4', 5000.0, 'Zoser');
+INSERT INTO Conta (id, numero, saldo, cliente) VALUES (nextval('Conta_SEQ'), '999-9', 100.0, 'Junior Java');
